@@ -87,9 +87,7 @@ html_theme_options = {
 	"vcs_pageview_mode": 'blob',
 	"navigation_depth": 5,
 }
-html_css_files = [
-	'css/override.css',
-]
+pyTooling_ReadTheDocsStyle = True
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
@@ -292,7 +290,6 @@ pyTooling_Dependency_Requirements = {
 	"packaging":     {"pyproject": True},
 	"publishing":    {"file":      "../dist/requirements.txt"},
 }
-pyTooling_Dependency_PackageOverrides = "Dependency.PackageOverrides.yaml"
 
 
 # ==============================================================================
